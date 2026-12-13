@@ -12,6 +12,6 @@
   "author": "Richard Blondet <developer@richardblondet.com>",
   "license": "MIT",
   "devDependencies": {
-    "jasmine": "^3.5.0"
+    "jasmine": "^3.6.1"
   }
 }
